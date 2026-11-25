@@ -1,9 +1,9 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import Form from './components/Form'
+import PegandoUsuarios from './components/Axios'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <Form />
+    <PegandoUsuarios/>
   </StrictMode>,
 )
