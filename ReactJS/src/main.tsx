@@ -1,9 +1,9 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import PegandoUsuarios from './components/Axios'
+import Loading from './components/Loading/Loading' 
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <PegandoUsuarios/>
+    <Loading/>
   </StrictMode>,
 )
