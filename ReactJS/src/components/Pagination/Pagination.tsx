@@ -15,7 +15,7 @@ interface ProductsResponse {
 import axios from "axios";
 import { useEffect, useState } from "react";
 
-const LIMIT = 5;
+const LIMIT = 10;
 
 function Pagination() {
   const [products, setProducts] = useState<Product[]>([]);
