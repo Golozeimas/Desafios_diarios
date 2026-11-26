@@ -1,9 +1,9 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import Loading from './components/Loading/Loading' 
+import { App } from './pages/App'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <Loading/>
+    <App/>
   </StrictMode>,
 )
