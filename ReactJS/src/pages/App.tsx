@@ -1,8 +1,8 @@
-import Pagination from "../components/Pagination/Pagination";
+import FiltroFrontEnd from "../components/Filtros/FiltragemNoFront";
 export function App() {
   return (
     <>
-    <Pagination/>
+    <FiltroFrontEnd/>
     </>
   );
 }
