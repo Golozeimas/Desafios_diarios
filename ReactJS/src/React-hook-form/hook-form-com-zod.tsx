@@ -1,19 +1,22 @@
 import { useForm } from 'react-hook-form'
+import './hook-form-configs.css'
 
 interface FormDataProps{
     name: string,
+    email: string,
     password: string
 }
 
-function hookForm(){
+function Form(){
 
     const{ register, 
         handleSubmit, 
         formState: {errors}, 
         reset,
-    } = useForm<FormDataProps>({ // inicia a gerenciação dos formulários
+    } = useForm<FormDataProps>({ /* inicia a gerenciação dos formulários */
         defaultValues: {
             name: "",
+            email: "",
             password: ""
         },
     });
@@ -21,11 +24,13 @@ function hookForm(){
     function onSubmit(data: FormDataProps){
         console.log('Formulário válidado!')
         console.log(data)
-        reset() // redefine os campos dos formulários
+        reset() /* redefine os campos dos formulários */
     }
 
+
+    /* Valida e gerencia a submissão, faz o mesmo que o e.eventDefault() */
     return(
-        <form onSubmit={handleSubmit(onSubmit)}> // Valida e gerencia a submissão, faz o mesmo que o e.eventDefault()
+        <form onSubmit={handleSubmit(onSubmit)}> 
             <input 
             placeholder="Nome do usuário"
             {...register("name", { // register, inicia o campo, e coloca validações
@@ -37,8 +42,27 @@ function hookForm(){
             })}
             />
 
-            {errors.name && <p>{errors.name.message}</p>} // pega os erros e mostra embaixo do campo, é dinâmico
+            
+            {errors.name && <p>{errors.name.message}</p>}
+            
 
+            <input 
+            placeholder='Email'
+            {...register("email", {
+                required: "O email é obrigatório",
+                minLength:{
+                    value: 10,
+                    message: "Email muito curto!"
+                },
+                pattern: {
+                    value: /^[^\s@]+@[^\s@]+\.[^\s@]+$/,
+                    message: "Digite um endereço de e-mail válido",
+                }
+            })}
+            />
+
+            {errors.email && <p>{errors.email.message}</p>}
+            
             <input 
             placeholder="Senha"
             {...register("password", {
@@ -58,4 +82,4 @@ function hookForm(){
 
 }
 
-export default hookForm
+export default Form

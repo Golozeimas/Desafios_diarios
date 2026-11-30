@@ -1,8 +1,9 @@
-import FiltroFrontEnd from "../components/Filtros/FiltragemNoFront";
+import Form from "../React-hook-form/hook-form-com-zod";
+
 export function App() {
   return (
     <>
-    <FiltroFrontEnd/>
+    <Form/>
     </>
   );
 }
