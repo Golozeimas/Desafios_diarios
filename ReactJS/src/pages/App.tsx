@@ -1,9 +1,9 @@
-import Form from "../React-hook-form/hook-form-com-zod";
+import FormHookZod from "../React-hook-form-e-Zod/form";
 
 export function App() {
   return (
     <>
-    <Form/>
+    <FormHookZod/>
     </>
   );
 }
