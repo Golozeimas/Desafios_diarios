@@ -1,0 +1,160 @@
+.catalog-container {
+  max-width: 1064px;
+  margin: 0 auto;
+  padding: 24px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #111827;
+  background-color: #ffffff;
+}
+
+.catalog-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.catalog-title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.toggle-price-btn {
+  background-color: #ffffff;
+  color: #111827;
+  border: 1px solid #d4d4d8;
+  border-radius: 9999px;
+  padding: 8px 18px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.toggle-price-btn:hover {
+  background-color: #f4f4f5;
+  border-color: #a1a1aa;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 500px);
+  justify-content: center;
+  gap: 16px;
+}
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  width: 500px;
+  height: 200px;
+  padding: 20px;
+  background-color: #ffffff;
+  border: 1px solid #e4e4e7;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+.product-name {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.product-price {
+  margin: 0 0 8px 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.product-price:empty {
+  display: none;
+}
+
+.product-status {
+  margin: 0 0 10px 0;
+  font-size: 15px;
+  font-weight: 400;
+  text-transform: capitalize;
+}
+
+.product-status--available {
+  color: #15803d;
+}
+
+.product-status--unavailable {
+  color: #ef4444;
+}
+
+.product-promotion {
+  margin: 0 0 12px 0;
+  font-size: 15px;
+  font-weight: 400;
+  color: #15803d;
+}
+
+.product-promotion:empty {
+  display: none;
+}
+
+.product-last-units {
+  order: 2;
+  margin-top: auto;
+  margin-bottom: 10px;
+}
+
+.product-last-units h5 {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 400;
+  color: #9a3412;
+}
+
+.buy-btn {
+  order: 3;
+  margin-top: auto;
+  width: 100%;
+  padding: 12px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: #145a28;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.product-last-units ~ .buy-btn,
+.buy-btn:has(+ .product-last-units) {
+  margin-top: 0;
+}
+
+.buy-btn:hover:not(:disabled) {
+  background-color: #0f471f;
+}
+
+.buy-btn:disabled {
+  background-color: #f3f4f6;
+  color: #52525b;
+  cursor: not-allowed;
+}
+
+.empty-state {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 24px;
+  text-align: center;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #52525b;
+}
+
+@media (max-width: 1080px) {
+  .products-grid {
+    grid-template-columns: 500px;
+  }
+}
