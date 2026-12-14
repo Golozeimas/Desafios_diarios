@@ -1,9 +1,8 @@
-import Frases from "../GeradorDeFrases/Frases";
-
+import DescubraIdade from "../Descubra_idade/DescubraIdade";
 export function App() {
   return (
     <>
-    <Frases/>
+    <DescubraIdade/>
     </>
   );
 }
