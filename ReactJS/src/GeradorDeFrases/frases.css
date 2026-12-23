@@ -1,0 +1,86 @@
+.frases-page {
+    width: 100%;
+    min-height: 100vh;
+    background: radial-gradient(circle at top left, #e0f2fe 0%, #f8fafc 45%, #eef2ff 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.frases-card {
+    width: 100%;
+    max-width: 460px;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+    padding: 36px 28px;
+    box-shadow: 0 20px 45px rgba(15, 23, 42, 0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.frases-logo {
+    max-width: 260px;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    margin-bottom: 24px;
+}
+
+.frases-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 16px 0;
+}
+
+.frases-category-area {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.frases-category-button {
+    padding: 10px 20px;
+    border-radius: 9999px;
+    border: 1.5px solid #cbd5e1;
+    background-color: #f8fafc;
+    color: #334155;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.frases-category-button:hover {
+    border-color: #38bdf8;
+    background-color: #f0f9ff;
+    color: #0369a1;
+    transform: translateY(-1px);
+}
+
+.frases-button {
+    width: 100%;
+    background: linear-gradient(135deg, #0284c7 0%, #2563eb 100%);
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25);
+    transition: transform 0.15s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.frases-button:hover {
+    filter: brightness(1.06);
+    box-shadow: 0 10px 24px rgba(37, 99, 235, 0.32);
+    transform: translateY(-1px);
+}
